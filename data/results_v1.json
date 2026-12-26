@@ -1,0 +1,143 @@
+[
+  {
+    "id": 1,
+    "question": "En quelle annee l'entreprise a-t-elle ete fondee ?",
+    "expected": "2018",
+    "answer": "L’entreprise a été fondée en 2018 (p. 1).",
+    "status": "ok",
+    "correct": true,
+    "page_found": true,
+    "timings_ms": {
+      "indexation": 520.5,
+      "recherche": 48.3,
+      "generation": 789.0,
+      "total": 1358.2
+    }
+  },
+  {
+    "id": 2,
+    "question": "Combien de personnes emploie la societe ?",
+    "expected": "45",
+    "answer": "45 personnes (p. 1).",
+    "status": "ok",
+    "correct": true,
+    "page_found": true,
+    "timings_ms": {
+      "recherche": 20.2,
+      "generation": 437.9,
+      "total": 458.5
+    }
+  },
+  {
+    "id": 3,
+    "question": "Quel montant a ete investi en recherche et developpement en 2025 ?",
+    "expected": "420 000",
+    "answer": "420 000 dinars (p. 1).",
+    "status": "ok",
+    "correct": false,
+    "page_found": true,
+    "timings_ms": {
+      "recherche": 16.4,
+      "generation": 524.2,
+      "total": 540.8
+    }
+  },
+  {
+    "id": 4,
+    "question": "Quel etait le chiffre d'affaires au T3 2025 ?",
+    "expected": "0,85",
+    "answer": "Le chiffre d'affaires au T3 2025 était de **0,85 millions de dinars** (p. 2).",
+    "status": "ok",
+    "correct": true,
+    "page_found": true,
+    "timings_ms": {
+      "recherche": 20.3,
+      "generation": 278.8,
+      "total": 299.5
+    }
+  },
+  {
+    "id": 5,
+    "question": "Combien de nouveaux clients ont ete acquis au T4 2025 ?",
+    "expected": "31",
+    "answer": "31 nouveaux clients (p. 2).",
+    "status": "ok",
+    "correct": true,
+    "page_found": true,
+    "timings_ms": {
+      "recherche": 24.5,
+      "generation": 272.5,
+      "total": 297.3
+    }
+  },
+  {
+    "id": 6,
+    "question": "Quel est le chiffre d'affaires annuel total 2025 ?",
+    "expected": "3,2",
+    "answer": "Le chiffre d'affaires annuel total 2025 est de **3,2 millions de dinars** (p. 2).",
+    "status": "ok",
+    "correct": true,
+    "page_found": true,
+    "timings_ms": {
+      "recherche": 18.9,
+      "generation": 271.0,
+      "total": 290.3
+    }
+  },
+  {
+    "id": 7,
+    "question": "Quelle est l'autonomie de la batterie du capteur AquaSense v2 ?",
+    "expected": "24 mois",
+    "answer": "L’autonomie de la batterie du capteur AquaSense v2 est de **24 mois** (avec panneau solaire intégré) (p. 3).",
+    "status": "ok",
+    "correct": false,
+    "page_found": true,
+    "timings_ms": {
+      "recherche": 10.2,
+      "generation": 265.5,
+      "total": 276.0
+    }
+  },
+  {
+    "id": 8,
+    "question": "Dans quelle ville le nouveau bureau ouvrira-t-il en 2026 ?",
+    "expected": "Sfax",
+    "answer": "Le nouveau bureau ouvrira à **Sfax** (p. 4).",
+    "status": "ok",
+    "correct": true,
+    "page_found": true,
+    "timings_ms": {
+      "recherche": 14.4,
+      "generation": 239.4,
+      "total": 254.1
+    }
+  },
+  {
+    "id": 9,
+    "question": "Qui est le directeur general d'Oasis Tech ?",
+    "expected": "Information absente",
+    "answer": "Je ne trouve pas cette information dans le document.",
+    "status": "not_found",
+    "correct": true,
+    "page_found": null,
+    "timings_ms": {
+      "recherche": 22.6,
+      "generation": 418.0,
+      "total": 440.9
+    }
+  },
+  {
+    "id": 10,
+    "question": "Quel est le prix de vente du capteur AquaSense v2 ?",
+    "expected": "Information absente",
+    "answer": "Je ne trouve pas cette information dans le document.",
+    "status": "not_found",
+    "correct": true,
+    "page_found": null,
+    "timings_ms": {
+      "recherche": 17.4,
+      "generation": 233.3,
+      "total": 251.0
+    }
+  }
+]
